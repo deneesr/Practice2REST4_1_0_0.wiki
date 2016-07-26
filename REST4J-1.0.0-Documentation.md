@@ -4,7 +4,7 @@ REST4J framework provides configuration model for Java-based enterprise applicat
 Framework integration is provided by include REST4J servlet into projects web.xml and added configuration xml file. This configuration xml file shoul be in WEB-INF/config directory and should be called configuration.xml.
 Your folder will look like this:
 
-![](https://drive.google.com/file/d/0B8-f3rQrRUJSVW40LTNJVHZfaUE/view?usp=sharing)
+![](https://cloud.mail.ru/public/EB7S/eEsjFbJw1)
  
 Your xml file configuration will look like this:
 <controllers>
