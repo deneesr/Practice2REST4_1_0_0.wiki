@@ -33,29 +33,30 @@ Your xml file configuration will look like this:
 `</controllers>`
 
 Also you need add to web.xml servlet and listener. Your web.xml file will look like this: 
+
 `<web-app>`
 
-  `<listener>`
+    `<listener>`
 
-       `<listener-class>ua.com.as.configuration.StartupListener</listener-class>`
+        `<listener-class>ua.com.as.configuration.StartupListener</listener-class>`
 
- `</listener>`
+    `</listener>`
 
- `<servlet>`
+    `<servlet>`
 
-     `<servlet-name>dispatcherServlet</servlet-name>`
+        `<servlet-name>dispatcherServlet</servlet-name>`
 
-     `<servlet-class>ua.com.as.servlet.DispatcherServlet</servlet-class>`
+        `<servlet-class>ua.com.as.servlet.DispatcherServlet</servlet-class>`
 
- `</servlet>`
+    `</servlet>`
 
- `<servlet-mapping>`
+    `<servlet-mapping>`
 
-     `<servlet-name>dispatcherServlet</servlet-name>`
+        `<servlet-name>dispatcherServlet</servlet-name>`
 
-     `<url-pattern>/*</url-pattern>`
+        `<url-pattern>/*</url-pattern>`
 
- `</servlet-mapping>`
+    `</servlet-mapping>`
 
 `</web-app>`
 
