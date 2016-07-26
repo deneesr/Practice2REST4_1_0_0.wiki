@@ -4,7 +4,7 @@ REST4J Integration
 Framework integration is provided by include REST4J servlet into projects web.xml and added configuration xml file. This configuration xml file shoul be in WEB-INF/config directory and should be called configuration.xml.
 Your folder will look like this:
 
-![](https://cloud.mail.ru/public/EB7S/eEsjFbJw1) 
+![](https://cloclo19.datacloudmail.ru/view/1_IMPORTANT_LINK_GITHUB/1_0_0.png?etag=639BD77170184EC735B8BEB50F02DFFA52E5A6F4&x-email=deneesr%40mail.ru)
  
 Your xml file configuration will look like this:
 <controllers>
