@@ -7,19 +7,31 @@ Your folder will look like this:
 ![](https://drive.google.com/file/d/0B8-f3rQrRUJSVW40LTNJVHZfaUE/view?usp=sharing)
  
 Your xml file configuration will look like this:
-<controllers>
- <controller className="ExampleClass" classPackage="com.test.ExampleClass">
- <rest path="/getExample" action="GET">
- <method name="exampleMethod">
- </method>
- </rest>
 
- <rest path="/postExample" action="POST">
- <method name="anotherExampleMethod">
- </method>
- </rest>
- </controller>
-</controllers>
+`<controllers>`
+
+   `<controller className="ExampleClass" classPackage="com.test.ExampleClass">`
+
+     `<rest path="/getExample" action="GET">`
+
+       `<method name="exampleMethod">`
+
+       `</method>`
+
+    `</rest>`
+
+     `<rest path="/postExample" action="POST">`
+
+        `<method name="anotherExampleMethod">`
+
+        `</method>`
+
+    `</rest>`
+
+  `</controller>`
+
+`</controllers>`
+
 Also you need add to web.xml servlet and listener. Your web.xml file will look like this: 
 `<web-app>`
 
