@@ -10,25 +10,25 @@ Your xml file configuration will look like this:
 
 `<controllers>`
 
-   `<controller className="ExampleClass" classPackage="com.test.ExampleClass">`
+    `<controller className="ControllerTestClass" classPackage="ua.com.as.service.ControllerClassTest">`
 
-     `<rest path="/getExample" action="GET">`
+        `<rest path="/getTest" action="GET">`
 
-       `<method name="exampleMethod">`
+            `<method name="getTest">`
 
-       `</method>`
+            `</method>`
 
-    `</rest>`
+        `</rest>`
 
-     `<rest path="/postExample" action="POST">`
+        `<rest path="/postTest" action="POST">`
 
-        `<method name="anotherExampleMethod">`
+            `<method name="postTest">`
 
-        `</method>`
+            `</method>`
 
-    `</rest>`
+        `</rest>`
 
-  `</controller>`
+    `</controller>`
 
 `</controllers>`
 
