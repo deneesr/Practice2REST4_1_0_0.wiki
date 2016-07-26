@@ -1,4 +1,4 @@
-Introduction
+# Introduction
 REST4J framework provides configuration model for Java-based enterprise applications. REST4J allows connect any amount of controllers to web-application without servlets issues. 
 REST4J Integration
 Framework integration is provided by include REST4J servlet into projects web.xml and added configuration xml file. This configuration xml file shoul be in WEB-INF/config directory and should be called configuration.xml.
